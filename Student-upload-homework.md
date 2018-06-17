@@ -4,7 +4,7 @@
 1. After you write your homework save the content in .txt file
 2. Click the upload button next to the task you are ready with
 3. Browse to the file and select it
-4. Now you should wait up to 5 seconds and the your score will appear on the page next to the task number
+4. Now you should wait up to 5 seconds and your score will appear on the page next to the task number
 
 Make sure your code builds successfully. If the build fails, an alert box will appear on the screen after uploading.
 If you would like to fix the problem, you should edit your homework. The steps, you should follow, are described below.
