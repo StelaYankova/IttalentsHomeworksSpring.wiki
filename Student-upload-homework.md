@@ -9,7 +9,7 @@
 Make sure your code builds successfully. If the build fails, an alert box will appear on the screen after uploading.
 If you would like to fix the problem, you should edit your homework. The steps, you should follow, are described below.
 ## Edit your homework
-1. If you would like to make changes after you have uploaded your homework click on the task number
+1. If you would like to make changes after you have uploaded your homework, click on the task number
 2. Now a textarea with the file content will appear on the screen, you can edit your task from there
 3. When you are ready, just click outside the textarea and the system calculations will start automitically
 4. Now you should wait up to 5 seconds and the your score will appear on the page next to the task number
