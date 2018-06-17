@@ -16,7 +16,7 @@ If you would like to fix the problem, you should edit your homework. The steps, 
 
 Make sure your code builds successfully. If the build fails, an alert box will appear on the screen after editing.
 If you would like to fix the problem, you should edit the homework again.
-### Overview
+### Overview - how to see all of your results
 * Click on your homework assignment and your tasks will appear on the screen. The score of each task will appear next to the task number
 * On the bottom of the page the average score of the tasks will appear
 * If you browse to the page with all of the assignments, you will see their average score on the bottom of the page
