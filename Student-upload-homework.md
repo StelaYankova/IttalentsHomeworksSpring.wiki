@@ -1,7 +1,7 @@
 # Homework upload
 
 ## Upload your homework
-1. After you write your homework save the content in .txt file
+1. After you write your homework save the content in .txt file. If the extension is another, an error alert will appear.
 2. Click the upload button next to the task you are ready with
 3. Browse to the file and select it
 4. Now you should wait up to 5 seconds and your score will appear on the page next to the task number
